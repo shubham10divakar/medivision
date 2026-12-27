@@ -5,7 +5,8 @@ Paths, source checkpoints and private to-dos are in `LOCAL_NOTES.md`, which exis
 
 ## State (2026-12-27)
 
-- Version **0.1.0** is on [PyPI](https://pypi.org/project/medivision/). Tested by installing it from there and predicting.
+- Version 0.1.0 is on [PyPI](https://pypi.org/project/medivision/), tested by installing it from there and predicting.
+- Version **0.1.1** only adds links to the PyPI page; code and weights are those of 0.1.0. PyPI shows whether it is uploaded.
 - 11 models are in the public Hugging Face repo [sdmlai/medivision](https://huggingface.co/sdmlai/medivision), tag `v0.1.0`. No login needed.
 - Models of the package [xrayzoo](https://pypi.org/project/xrayzoo/) also work, as `xrayzoo/<name>`.
 
@@ -84,5 +85,4 @@ python -m pytest tests
 
 - Check the terms of every dataset for sharing trained weights, RSNA and COVID first.
 - Test on Linux or Colab.
-- 0.1.1: carries the GitHub links on PyPI, which are in `pyproject.toml` since 0.1.0 was released.
 - Later: external tests, thresholds per finding for ChestX-ray14, Grad-CAM, batch export to CSV, skin and eye images.

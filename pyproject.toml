@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "medivision"
-version = "0.1.0"
+version = "0.1.1"
 description = "Pretrained PyTorch models for medical images: brain MRI, blood cells, malaria and chest X-rays. For research only."
 readme = "README.md"
 requires-python = ">=3.9"
