@@ -6,9 +6,25 @@ Paths, source checkpoints and private to-dos are in `LOCAL_NOTES.md`, which exis
 ## State (2026-12-27)
 
 - Version 0.1.0 is on [PyPI](https://pypi.org/project/medivision/), tested by installing it from there and predicting.
-- Version **0.1.1** only adds links to the PyPI page; code and weights are those of 0.1.0. PyPI shows whether it is uploaded.
+- Version **0.1.1** only adds links to the PyPI page; code and weights are those of 0.1.0. See "Pick up here".
 - 11 models are in the public Hugging Face repo [sdmlai/medivision](https://huggingface.co/sdmlai/medivision), tag `v0.1.0`. No login needed.
 - Models of the package [xrayzoo](https://pypi.org/project/xrayzoo/) also work, as `xrayzoo/<name>`.
+
+## Pick up here: finish 0.1.1
+
+Done: version raised, 16 tests passed, built, `twine check` passed, the wheel tried in a separate environment, release commit `ea6221a` pushed.
+
+Open, in this order:
+
+1. See whether 0.1.1 is on [PyPI](https://pypi.org/project/medivision/#history). If not, the owner uploads it from the package folder:
+   `python -m twine upload dist/*`. `dist/` holds only the two 0.1.1 files. It is not in git; if it is gone, check out `ea6221a` and run
+   `python -m build`.
+2. Install 0.1.1 from PyPI in a new environment, run one prediction, and check that the page shows the GitHub and Hugging Face links.
+3. Tag the release commit, not the newest one: `git tag -a v0.1.1 ea6221a -m "medivision 0.1.1, as released on PyPI"`, then
+   `git push origin v0.1.1`.
+4. Remove this section and update "State". Then go on with "Next".
+
+Optional, on the GitHub website: publish a release page for each tag, and add the Hugging Face link under "About".
 
 ## Layout
 
