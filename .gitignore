@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+weights/
+.venv/
+venv/
+*.safetensors
+*.pt
+*.pth
+.env
+tools/sources.json
+LOCAL_NOTES.md

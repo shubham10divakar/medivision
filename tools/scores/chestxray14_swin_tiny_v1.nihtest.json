@@ -1,0 +1,1 @@
+{"images": 2000, "mean_auc": 0.8492142857142858, "findings": 14, "auc": {"Atelectasis": 0.825, "Cardiomegaly": 0.909, "Effusion": 0.851, "Infiltration": 0.746, "Mass": 0.883, "Nodule": 0.835, "Pneumonia": 0.791, "Pneumothorax": 0.913, "Consolidation": 0.749, "Edema": 0.857, "Emphysema": 0.949, "Fibrosis": 0.9, "Pleural_Thickening": 0.801, "Hernia": 0.88}, "above_half": 0.3395}
