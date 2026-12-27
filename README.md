@@ -2,6 +2,9 @@
 
 Pretrained PyTorch models for medical images, behind one small API: brain MRI, blood cells, malaria and chest X-rays.
 
+- **Weights on Hugging Face:** https://huggingface.co/sdmlai/medivision
+- **Package on PyPI:** https://pypi.org/project/medivision/
+
 > **For research only.** These models are not medical devices, have not been validated in a clinic, and must not be used for
 > diagnosis or treatment. Their scores are not calibrated probabilities.
 

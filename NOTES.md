@@ -78,6 +78,7 @@ python -m pytest tests
 3. Run the tests. Empty `dist/`, then `python -m build` and `python -m twine check dist/*`.
 4. `python -m twine upload dist/*`, with a PyPI token limited to this project.
 5. Install from PyPI in a new environment and run one prediction.
+6. Tag the released commit: `git tag -a v0.1.1 -m "medivision 0.1.1"`, then `git push origin v0.1.1`.
 
 ## Next
 
